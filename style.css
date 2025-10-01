@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Limelight&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: "Yrsa", serif;
+    font-optical-sizing: auto;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: #F5F5F0;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 70px;
+    height: 15%;
+}
+
+.left-nav{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.left-nav a{
+    font-size: 18px;
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+}
+
+.right-nav{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.right-nav a{
+    font-size: 18px;
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+}
+
+.center-nav h1{
+    font-family: "Limelight", sans-serif;
+    color: #222;
+    font-size: 35px;
+}
+
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.heading h1{
+    color: #222;
+    font-size: 300px;
+    font-weight: 500;
+    font-family: "Helvetica Neue";
+}
+
+.side-heading{
+    margin-top: 40px;
+    width: 20%;
+    padding-left: 50px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.side-heading-top h3{
+    font-size: 23px;
+}
+
+.side-heading-top p{
+    margin-top: 7px;
+    font-size: 16px;
+    line-height: 22px;
+}
+
+.side-heading-bottom h3{
+    font-size: 23px;
+}
+
+.side-heading-bottom p{
+    margin-top: 7px;
+    font-size: 16px;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    margin-top: 70px;
+}
+
+footer h3{
+    font-weight: 400;
+}
+
+.cursive{
+    font-family: "Birthstone", cursive;
+  font-weight: 400;
+  font-size: 40px;
+  font-style: normal;
+}
+
+.shop-the-look{
+    font-size: 23px;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.first-img{
+    height: 250px;
+    position: absolute;
+    right: 45%;
+    border-radius: 30px;
+}
+
+
+.second-img{
+    height: 250px;
+    position: absolute;
+    right: 34%;
+    top: 70%;
+    border-radius: 30px;
+}
+
+.third-img{
+    border-radius: 30px;
+    height: 400px;
+    right: 21%;
+    top: 44%;
+    position: absolute;
+}
+
